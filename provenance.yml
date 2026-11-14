@@ -8,6 +8,12 @@ artifacts:
   authentication/tegna-authentication.yml:
     method: derived
     evidence: declared in the artifact
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   collections/tegna-premion-content-api.opencollection.json:
     method: unknown
     evidence: no authorship recorded
@@ -20,8 +26,14 @@ artifacts:
   conventions/tegna-conventions.yml:
     method: unknown
     evidence: no authorship recorded
+  data-license/tegna-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
   data-model/tegna-data-model.yml:
     method: derived
+    evidence: declared in the artifact
+  eligibility/tegna-eligibility.yml:
+    method: harvested
     evidence: declared in the artifact
   errors/tegna-problem-types.yml:
     method: unknown
@@ -38,6 +50,9 @@ artifacts:
   heartbeat/2026-11-06.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -47,7 +62,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -113,6 +128,9 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/tegna-lifecycle.yml:
     method: unknown
     evidence: no authorship recorded
@@ -139,6 +157,9 @@ artifacts:
   openapi/tegna-yoast-v1-api-openapi.yml:
     method: derived
     evidence: declared in the artifact
+  overlays/tegna-yoast-v1-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
   packages/tegna-packages.yml:
     method: searched
     evidence: declared in the artifact
@@ -160,6 +181,9 @@ artifacts:
   press/2026-05-25-05-ask-chatgpt-why-should-i-advertise-with-tegna.md:
     method: unknown
     evidence: no authorship recorded
+  privacy/tegna-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/tegna-rate-limits.yml:
     method: unknown
     evidence: no authorship recorded
@@ -198,6 +222,9 @@ artifacts:
     evidence: declared in the artifact
   sla/tegna-sla.yml:
     method: generated
+    evidence: declared in the artifact
+  terms/tegna-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   vocabulary/tegna-vocabulary.yml:
     method: unknown
